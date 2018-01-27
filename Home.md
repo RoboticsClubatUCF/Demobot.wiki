@@ -1,1 +1,3 @@
-Welcome to the Demobot wiki!
+# Welcome to the Demobot wiki!
+
+## Table of Contents:
